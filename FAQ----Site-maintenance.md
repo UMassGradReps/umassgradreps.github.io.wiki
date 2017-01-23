@@ -1,1 +1,1 @@
-* [How do I get the post to display a snippet?]()
+* [How do I get the post to display a snippet?](https://github.com/UMassGradReps/umassgradreps.github.io/wiki/How-do-I-get-the-post-to-display-a-snippet%3F)
